@@ -1,0 +1,1 @@
+# Privacy Policy charge6 is a personal, single-user tool. It reads the owner's own sleep, heart rate and activity data from the Google Health API with read-only access. The data is shown to the owner through their own AI assistant (Anthropic's Claude). It is not sold or used for advertising. Access can be revoked at any time at https://myaccount.google.com/permissions. 
